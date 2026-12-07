@@ -13,7 +13,7 @@ Feature: Create organization integration details
     * def configId = karate.get('configId', null)
     * def configName = karate.get('configName', 'testConfig')
     * def vendorId = karate.get('vendorId')
-    * def transmissionMethod = karate.get('transmissionMethod', "File Download")
+    * def transmissionMethod = karate.get('transmissionMethod', "File download")
     * def fileFormat = karate.get('fileFormat', "EDI")
     * def accountNoList = karate.get('accountNoList', null)
     * def defaultAcquisitionMethods = karate.get('defaultAcquisitionMethods', [globalPurchaseAcqMethodId])
